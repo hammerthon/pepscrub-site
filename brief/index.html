@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RUO enforcement brief · PepScrub</title>
+<meta name="description" content="What FDA warning letters and Lilly lawsuits against research-use-only sellers actually cite, and which website changes reduce the risk.">
+<meta name="theme-color" content="#060A13">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://pepscrub.com/brief/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PepScrub">
+<meta property="og:title" content="RUO enforcement brief · PepScrub">
+<meta property="og:description" content="What FDA warning letters and Lilly lawsuits against research-use-only sellers actually cite, and which website changes reduce the risk.">
+<meta property="og:url" content="https://pepscrub.com/brief/">
+<meta property="og:image" content="https://pepscrub.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#060A13}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a lab-notebook document. Narrow reading column, wide tables break out, a sticky contents rail on desktop. */
+:root{
+  --paper:#F5F7FB; --sheet:#FFFFFF; --ink:#0D1526; --ink-2:#56627A; --rule:#E2E8F1; --tint:#EEF2F8;
+  --accent:#2E5BFF; --accent-soft:#E9EEFF;
+  --crit:#D93A3F; --crit-bg:#FDECEC; --high:#C9650A; --high-bg:#FEF0E1; --med:#9A7300; --med-bg:#FAF3D9; --low:#56627A; --low-bg:#EEF2F8;
+  --f-display:"Plus Jakarta Sans",Inter,system-ui,sans-serif;
+  --f-body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#090E19; --sheet:#101828; --ink:#E8EDF6; --ink-2:#98A4BA; --rule:#202B40; --tint:#162036;
+  --accent:#6F8DFF; --accent-soft:#18234A;
+  --crit:#FF6E71; --crit-bg:#3A1719; --high:#FFA04A; --high-bg:#3A2511; --med:#E6C24C; --med-bg:#332A0F; --low:#98A4BA; --low-bg:#162036;
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#090E19; --sheet:#101828; --ink:#E8EDF6; --ink-2:#98A4BA; --rule:#202B40; --tint:#162036;
+  --accent:#6F8DFF; --accent-soft:#18234A;
+  --crit:#FF6E71; --crit-bg:#3A1719; --high:#FFA04A; --high-bg:#3A2511; --med:#E6C24C; --med-bg:#332A0F; --low:#98A4BA; --low-bg:#162036;
+  color-scheme:dark;}
+.brandmark{display:inline-flex;align-items:center;gap:8px}
+.brandmark svg{width:22px;height:22px}
+.sheet-radius{border-radius:12px}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-block:28px 64px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
+@media (max-width:900px){.wrap{grid-template-columns:minmax(0,1fr);gap:0}}
+
+/* contents rail */
+.rail{position:sticky;top:calc(env(safe-area-inset-top,0px) + 24px);align-self:start;font-size:13.5px}
+.rail h2{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);font-weight:500;margin:0 0 10px}
+.rail ol{list-style:none;margin:0;padding:0;display:grid;gap:6px;border-left:1px solid var(--rule)}
+.rail a{display:block;padding-left:12px;color:var(--ink-2);text-decoration:none}
+.rail a:hover{color:var(--ink)}
+@media (max-width:900px){.rail{display:none}}
+
+/* document head */
+.label{display:flex;flex-wrap:wrap;gap:8px 16px;font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);
+  border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:8px 0;margin-bottom:28px}
+.label b{color:var(--ink);font-weight:500}
+h1{font-family:var(--f-display);font-stretch:78%;font-weight:800;font-size:clamp(40px,7vw,68px);line-height:.98;letter-spacing:-.01em;margin:0 0 18px;text-wrap:balance}
+.dek{font-size:19px;line-height:1.5;color:var(--ink-2);max-width:62ch;margin:0 0 24px}
+.notice{border:1px solid var(--rule);border-left:4px solid var(--accent);background:var(--sheet);padding:14px 18px;border-radius:4px;max-width:66ch;font-size:15px}
+.notice strong{font-weight:600}
+
+main{min-width:0}
+section{padding-top:44px}
+h2.sec{font-family:var(--f-display);font-stretch:85%;font-weight:700;font-size:28px;line-height:1.15;margin:0 0 6px;text-wrap:balance;display:flex;gap:12px;align-items:baseline}
+h2.sec .n{font-family:var(--f-mono);font-size:13px;font-weight:500;color:var(--accent);letter-spacing:.04em}
+h3{font-family:var(--f-display);font-stretch:90%;font-weight:700;font-size:19px;margin:26px 0 6px}
+p,li{max-width:68ch}
+.lede{color:var(--ink-2);margin-top:0}
+sup a{font-family:var(--f-mono);font-size:11px;text-decoration:none;padding:0 1px}
+ul.tight{padding-left:20px;display:grid;gap:8px}
+
+/* summary grid */
+.summary{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.summary li{background:var(--sheet);padding:16px 18px;max-width:none;font-size:15px}
+.summary li b{display:block;font-family:var(--f-display);font-stretch:88%;font-size:17px;font-weight:700;margin-bottom:4px;line-height:1.25}
+
+/* verdict callout */
+.verdict{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.stamp{font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:44px;line-height:1;color:var(--crit);border:3px solid var(--crit);padding:6px 12px 4px;border-radius:4px;transform:rotate(-4deg);margin-top:4px}
+.verdict p{margin:0 0 10px}
+@media (max-width:520px){.verdict{grid-template-columns:minmax(0,1fr)}.stamp{justify-self:start}}
+
+/* tables */
+.tbl{overflow-x:auto;margin-top:16px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+thead th{font-family:var(--f-mono);font-size:11.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-2);background:var(--tint);white-space:nowrap}
+td.mono,.mono{font-family:var(--f-mono);font-size:13px;font-variant-numeric:tabular-nums}
+td code{font-family:var(--f-mono);font-size:13px;background:var(--tint);padding:1px 5px;border-radius:3px;white-space:nowrap}
+.names td:nth-child(3){font-family:var(--f-mono);font-size:13px}
+.timeline td:first-child{white-space:nowrap;font-family:var(--f-mono);font-size:13px;font-variant-numeric:tabular-nums}
+.who{display:inline-block;font-family:var(--f-mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;padding:1px 7px;border-radius:3px;background:var(--tint);color:var(--ink-2);white-space:nowrap}
+.who.lilly{background:var(--accent-soft);color:var(--accent)}
+.who.doj{background:var(--crit-bg);color:var(--crit)}
+
+/* risk register */
+.sev{display:inline-block;font-family:var(--f-mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:3px;white-space:nowrap}
+.sev.crit{background:var(--crit-bg);color:var(--crit)}
+.sev.high{background:var(--high-bg);color:var(--high)}
+.sev.med{background:var(--med-bg);color:var(--med)}
+.sev.low{background:var(--low-bg);color:var(--low)}
+.risk{min-width:860px}
+.risk td:nth-child(1){width:92px}
+.risk td:nth-child(2){width:30%}
+.risk td:nth-child(2) b{font-weight:600;display:block}
+.risk td:nth-child(3){width:28%;color:var(--ink-2)}
+.risk tr.crit td:first-child{box-shadow:inset 4px 0 0 var(--crit)}
+.risk tr.high td:first-child{box-shadow:inset 4px 0 0 var(--high)}
+.risk tr.med td:first-child{box-shadow:inset 4px 0 0 var(--med)}
+.risk tr.low td:first-child{box-shadow:inset 4px 0 0 var(--low)}
+.inf{font-style:italic;color:var(--ink-2)}
+.scale{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:14px;font-size:14px}
+.scale div{display:grid;gap:4px;align-content:start}
+
+/* steps */
+ol.steps{list-style:none;counter-reset:s;padding:0;display:grid;gap:12px;margin-top:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;max-width:72ch}
+ol.steps li::before{content:counter(s);font-family:var(--f-mono);font-size:13px;width:28px;height:28px;border:1px solid var(--rule);border-radius:50%;display:grid;place-items:center;color:var(--accent);background:var(--sheet)}
+
+.cant{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:20px 22px;margin-top:14px}
+.cant p:last-child{margin-bottom:0}
+
+/* sources */
+ol.src{padding-left:0;list-style:none;display:grid;gap:8px;font-size:14px;counter-reset:src}
+ol.src li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px;max-width:none}
+ol.src li::before{counter-increment:src;content:"[" counter(src) "]";font-family:var(--f-mono);font-size:12.5px;color:var(--ink-2);padding-top:1px}
+ol.src a{word-break:break-word}
+.tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:3px;padding:0 5px;margin-left:6px;white-space:nowrap}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);font-size:13px;color:var(--ink-2)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="wrap">
+  <nav class="rail" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#renaming">Does renaming help?</a></li>
+      <li><a href="#timeline">Enforcement timeline</a></li>
+      <li><a href="#risks">Risk register</a></li>
+      <li><a href="#limits">What a site fix can't do</a></li>
+      <li><a href="#letter">If a warning letter arrives</a></li>
+      <li><a href="#payments">Payments and platforms</a></li>
+      <li><a href="#clinics">Clinics and med spas</a></li>
+      <li><a href="#method">Method and limits</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ol>
+  </nav>
+
+  <main>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E5BFF"/><stop offset="1" stop-color="#13C2B3"/></linearGradient>
+      <symbol id="cb-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#3F6BFF"/><path d="M17 36V13h9.5a8 8 0 0 1 0 16H17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="37" cy="11.5" r="5" fill="#22D3C5"/><circle cx="41.5" cy="21" r="2.6" fill="#9FF0E7"/></symbol>
+    </defs></svg>
+    <div class="label"><span class="brandmark"><svg aria-hidden="true"><use href="#cb-mark"/></svg><b>PepScrub</b> research brief</span><span>Research-use-only peptide sellers</span><span>Updated Dec 3, 2026</span><span>Not legal advice</span></div>
+    <h1>RUO Enforcement Brief</h1>
+    <p class="dek">This brief covers what Eli Lilly's lawsuits and the FDA's warning letters to "research use only" peptide sellers actually cite, how serious each risk is, and which website changes reduce it.</p>
+    <div class="notice"><strong>This is research, not legal advice.</strong> It summarizes public court filings, FDA letters and legal commentary as of December 3, 2026. Before you change your product list or policies, have a lawyer who handles FDA matters review them.</div>
+
+    <section id="summary">
+      <h2 class="sec"><span class="n">01</span>Summary</h2>
+      <ul class="summary">
+        <li><b>The RUO label hasn't protected anyone.</b>Every FDA letter reviewed here quotes the seller's "research use only" disclaimer, then finds the products are drugs for human use based on the website.<sup><a href="#s12">12</a>,<a href="#s16">16</a>–<a href="#s20">20</a></sup></li>
+        <li><b>Retatrutide is the top target.</b>It isn't approved anywhere. Lilly sued six sellers in August 2026 and five more in October. All five of the FDA's August letters listed it.<sup><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s5">5</a>,<a href="#s22">22</a></sup></li>
+        <li><b>Dosing content is the most-quoted evidence.</b>Examples include dose calculators, titration schedules and reconstitution guides. Lilly's complaint against one seller quotes its calculator word for word.<sup><a href="#s1">1</a>,<a href="#s20">20</a>,<a href="#s21">21</a></sup></li>
+        <li><b>Renaming doesn't help.</b>The FDA listed "GLP-3 RT" and "GLP-3R" in three of five August letters and wrote the real drug name beside each one.<sup><a href="#s16">16</a>–<a href="#s18">18</a></sup></li>
+        <li><b>It escalates past warning letters.</b>Lilly is seeking injunctions and the sellers' profits. Federal prosecutors got a 70-month sentence for one peptide seller's owner in July 2026.<sup><a href="#s1">1</a>,<a href="#s24">24</a></sup></li>
+        <li><b>A clean website reduces risk but doesn't remove it.</b>Regulators judge everything around the sale. A business that sells for human use can't fix that with wording. <a href="#limits">See section 05.</a></li>
+      </ul>
+    </section>
+
+    <section id="renaming">
+      <h2 class="sec"><span class="n">02</span>Does calling retatrutide "GLP-3 RT" help?</h2>
+      <div class="verdict">
+        <div class="stamp" aria-hidden="true">NO</div>
+        <div>
+          <p>Some community sellers have relabelled retatrutide as "GLP-3 RT", "GLP-3R" or "Reta". The FDA has seen through every version. In each letter below it printed the real compound name beside the seller's label and treated the product as an unapproved new drug.</p>
+          <p>Lilly's lawsuits don't depend on the name either. Its complaint against Lone Star Peptide rests on the sale of an unapproved new drug under state drug and consumer-protection laws. It makes no trademark claim, so what the label says doesn't matter.<sup><a href="#s1">1</a></sup></p>
+          <p class="inf">Our view, not a cited finding: a code name can read as an attempt to hide what's being sold, which hurts credibility with a regulator or a court.</p>
+        </div>
+      </div>
+      <div class="tbl">
+        <table class="names">
+          <thead><tr><th>Seller</th><th>FDA letter</th><th>Name the seller used</th><th>How FDA treated it</th></tr></thead>
+          <tbody>
+            <tr><td>Tex Peptides (TXP Innovations)</td><td class="mono">Aug 24, 2026</td><td>GLP-3 RT</td><td>Listed as "Retatrutide (GLP-3 RT)", an unapproved new drug<sup><a href="#s16">16</a></sup></td></tr>
+            <tr><td>NuScience Peptides</td><td class="mono">Aug 24, 2026</td><td>GLP-3 RT (Retatrutide) Research Peptide</td><td>Unapproved new drug<sup><a href="#s17">17</a></sup></td></tr>
+            <tr><td>Peak Performance Peptides</td><td class="mono">Aug 24, 2026</td><td>GLP-3R</td><td>Identified as retatrutide, sold in 5–30 mg strengths<sup><a href="#s18">18</a></sup></td></tr>
+            <tr><td>Peptide Partners</td><td class="mono">Aug 24, 2026</td><td>GLP-3 Reta</td><td>Listed as "GLP-3 Reta (Retatrutide)"<sup><a href="#s19">19</a></sup></td></tr>
+            <tr><td>Gram Peptides</td><td class="mono">Mar 31, 2026</td><td>GLP-1-R peptide</td><td>Identified as retatrutide<sup><a href="#s14">14</a></sup></td></tr>
+            <tr><td>Prime Sciences</td><td class="mono">Mar 31, 2026</td><td>GLP1-R, and GLP1-T for tirzepatide</td><td>Identified as retatrutide and tirzepatide<sup><a href="#s31">31</a></sup></td></tr>
+            <tr><td>Summit Research Peptides</td><td class="mono">Dec 10, 2024</td><td>Reta</td><td>Identified as retatrutide<sup><a href="#s12">12</a></sup></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>What does help:</strong> list a compound under its real chemical name with identity data only, or don't list it at all. For retatrutide, the risk comes from the compound, so a better label won't reduce it.</p>
+    </section>
+
+    <section id="timeline">
+      <h2 class="sec"><span class="n">03</span>Enforcement timeline</h2>
+      <p class="lede">These are the actions most relevant to online research-peptide sellers. Most of the 2026 lawsuits are still open. Outcomes are what had been reported by early December.</p>
+      <div class="tbl">
+        <table class="timeline">
+          <thead><tr><th>When</th><th>Who</th><th>What happened</th><th>Outcome so far</th></tr></thead>
+          <tbody>
+            <tr><td>2023–24</td><td><span class="who lilly">Lilly</span></td><td>Suits against med spas, wellness centers and online pharmacies selling tirzepatide under the Mounjaro name, for trademark infringement, false advertising and unfair competition.<sup><a href="#s9">9</a></sup></td><td>At least one settlement: Totality MediSpa agreed to stop implying it sold FDA-approved Mounjaro or Zepbound and to post a notice.<sup><a href="#s8">8</a></sup></td></tr>
+            <tr><td>Oct 2024</td><td><span class="who lilly">Lilly</span></td><td>Suits against Pivotal Peptides ("research grade" tirzepatide sold without a prescription), MangoRx and Genesis Lifestyle Medicine, for false advertising.<sup><a href="#s7">7</a></sup></td><td>Pivotal received a cease-and-desist first, then reportedly moved sales to social media and email. No final result found.<sup><a href="#s7">7</a></sup></td></tr>
+            <tr><td>Dec 10, 2024</td><td><span class="who">FDA</span></td><td>Warning letters to Summit Research Peptides, Xcel, SwissChems and Prime Peptides over GLP-1 products labelled for research.<sup><a href="#s12">12</a></sup></td><td>15 working days to respond. The letter warns of seizure and injunction.</td></tr>
+            <tr><td>2025</td><td><span class="who lilly">Lilly</span></td><td>Suits against telehealth companies, including Mochi Health, over compounded tirzepatide marketing.<sup><a href="#s10">10</a></sup></td><td>In June 2026 an Indiana judge refused to approve a confidential settlement in one Lilly case.<sup><a href="#s11">11</a></sup></td></tr>
+            <tr><td>Sep 9, 2025</td><td><span class="who">FDA</span></td><td>Over 100 letters about GLP-1 marketing. One went to GLP-1 Solution for using the name "MOUNJARO" and calling its product "the generic drug delivered in Ozempic".<sup><a href="#s1">1</a>,<a href="#s13">13</a></sup></td><td>Treated as false or misleading (misbranding).</td></tr>
+            <tr><td>Dec 12, 2025</td><td><span class="who">FDA</span></td><td>Letter to Pinnacle Peptides. SARMs labelled "for research only" were treated as unapproved new drugs.<sup><a href="#s32">32</a></sup></td><td>Warning letter issued.</td></tr>
+            <tr><td>Mar 31, 2026</td><td><span class="who">FDA</span></td><td>Seven sellers, including Gram Peptides, Prime Sciences and Pink Pony Peptides. Bacteriostatic water sold alongside the peptides was treated as a drug in its own right.<sup><a href="#s14">14</a></sup></td><td>Letters published April 7.</td></tr>
+            <tr><td>Apr 2026</td><td><span class="who doj">DOJ</span></td><td>A Utah physician was indicted for receiving misbranded peptides from China and selling them to more than 200 patients.<sup><a href="#s26">26</a></sup></td><td>Pending.</td></tr>
+            <tr><td>Jun 17, 2026</td><td><span class="who">FDA</span></td><td>Letter to Wholesale Peptide over prostate-health claims, despite "research use only" labelling.<sup><a href="#s15">15</a></sup></td><td>15 business days to respond.</td></tr>
+            <tr><td>Jul 2026</td><td><span class="who doj">DOJ</span></td><td>Paradigm Peptides owner sentenced to 70 months (N.D. Ind.). Products sold as SARMs contained testosterone. Separately, a Michigan seller of GLP-1 drugs got 21 months.<sup><a href="#s24">24</a>,<a href="#s25">25</a></sup></td><td>Sentenced.</td></tr>
+            <tr><td>Aug 12, 2026</td><td><span class="who lilly">Lilly</span></td><td>Six retatrutide suits: four RUO sellers (Astra Peptides, Legendary Peptides, Texas Peptides, Lone Star Peptide), a med spa (Aesthetic Envy) and a compounder (Striker Pharmacy).<sup><a href="#s2">2</a></sup></td><td>Lilly seeks permanent injunctions, damages, the sellers' profits and fees. Three defendants took their retatrutide pages down. The Aesthetic Envy case was dismissed with prejudice on Sep 11, with no terms made public. Legendary Peptides has moved to dismiss.<sup><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s33">33</a></sup></td></tr>
+            <tr><td>Aug 24, 2026</td><td><span class="who">FDA</span></td><td>Five RUO sellers: Tex Peptides, NuScience, Peak Performance, Peptide Partners and Royal Peptides. All five listed retatrutide.<sup><a href="#s16">16</a>–<a href="#s20">20</a>,<a href="#s22">22</a></sup></td><td>15 business days to respond. The letters warn of seizure and injunction.</td></tr>
+            <tr><td>Oct 8, 2026</td><td><span class="who lilly">Lilly</span></td><td>Five more retatrutide suits against three online retailers (LiveWell Peptides, American Peptides, Cenexa Labs), a weight-loss clinic (MedShape) and a med spa (Medrein Health &amp; Aesthetics).<sup><a href="#s5">5</a>,<a href="#s33">33</a></sup></td><td>Pending. The retailer claims rest on state consumer-protection law.</td></tr>
+            <tr><td>Oct 28, 2026</td><td><span class="who">HHS</span></td><td>Interim policy: HHS won't prioritize enforcement against licensed pharmacies, federal facilities and physicians compounding BPC-157, TB-500, KPV, MOTS-c, Semax and Epitalon under 503A. It creates no rights and doesn't mention research-use sellers.<sup><a href="#s29">29</a></sup></td><td>Interim. Published Oct 30. Comments closed in November.</td></tr>
+            <tr><td>Nov 2026</td><td><span class="who lilly">Lilly</span></td><td>Asked a Texas federal court for a permanent injunction against an online retatrutide seller.<sup><a href="#s6">6</a></sup></td><td>Pending.</td></tr>
+            <tr><td>Nov 19, 2026</td><td><span class="who">State</span></td><td>Kentucky's Board of Pharmacy refused to follow the HHS policy. It told pharmacies, including out-of-state ones shipping in, not to compound the six peptides or use "research use only" substances.<sup><a href="#s30">30</a></sup></td><td>In effect.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Warning letters alone haven't stopped many sellers. Public Citizen found that 11 of 14 sellers warned about retatrutide were still advertising unapproved peptides in May 2026.<sup><a href="#s27">27</a></sup> Lilly's lawsuits and the criminal cases are the escalation that followed.</p>
+    </section>
+
+    <section id="risks">
+      <h2 class="sec"><span class="n">04</span>Risk register</h2>
+      <p class="lede">Each risk below is tied to where it was actually cited. The last column lists the website or operating change that reduces it.</p>
+      <div class="scale">
+        <div><span class="sev crit">Critical</span>Central to lawsuits, criminal cases or every letter. Act now.</div>
+        <div><span class="sev high">High</span>Cited repeatedly as evidence. Fix before relaunch.</div>
+        <div><span class="sev med">Medium</span>Supporting evidence or business risk.</div>
+        <div><span class="sev low">Low</span>Basic hygiene. Necessary, but it doesn't protect you on its own.</div>
+      </div>
+      <div class="tbl">
+        <table class="risk">
+          <thead><tr><th>Severity</th><th>Risk</th><th>Where it was cited</th><th>Change that reduces it</th></tr></thead>
+          <tbody>
+            <tr class="crit"><td><span class="sev crit">Critical</span></td><td><b>Listing retatrutide under any name</b>It is investigational and not approved anywhere.</td><td>Lilly suits in Aug, Oct and Nov 2026. All five August 2026 FDA letters.<sup><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s5">5</a>,<a href="#s6">6</a>,<a href="#s22">22</a></sup></td><td>Remove it from the catalog, search, blog posts and ads. Renaming doesn't count as removing it.</td></tr>
+            <tr class="crit"><td><span class="sev crit">Critical</span></td><td><b>Dosing and preparation content</b>Dose calculators, titration schedules, reconstitution or injection guides, "peptide guides".</td><td>Lilly v. Lone Star ¶¶51–56 (calculator, dosing schedule, reconstitution walkthrough). The Royal Peptides and NuScience letters. April 2026 letters quoting a seller’s starting-dose instructions.<sup><a href="#s1">1</a>,<a href="#s17">17</a>,<a href="#s20">20</a>,<a href="#s21">21</a></sup></td><td>Delete all of it, including tool pages, PDFs and old blog posts. Set chat and support agents to decline dosing questions.</td></tr>
+            <tr class="crit"><td><span class="sev crit">Critical</span></td><td><b>Lab reports that don't match the product</b>Forged, edited, reused or missing COAs, or contents that differ from the label.</td><td>Paradigm Peptides: 70 months, with products sold as SARMs that contained testosterone. A law firm reports forged COAs were alleged.<sup><a href="#s23">23</a>,<a href="#s24">24</a></sup></td><td>Get a third-party COA for every lot, linked to the lab's own verification page where one exists. Match lot numbers across label, page and COA, and retire old reports.</td></tr>
+            <tr class="crit"><td><span class="sev crit">Critical</span></td><td><b>Ignoring a warning letter</b></td><td>Every letter warns of seizure and injunction. The Paradigm owner reportedly had FDA letters from 2020 and 2022.<sup><a href="#s16">16</a>,<a href="#s23">23</a></sup></td><td>Have a response plan with counsel before you need it. See <a href="#letter">section 06</a>.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Semaglutide and tirzepatide listings</b>These are the active ingredients of approved drugs.</td><td>Lilly v. Pivotal Peptides ("research grade" tirzepatide). Most FDA letters since 2024.<sup><a href="#s7">7</a>,<a href="#s12">12</a>,<a href="#s16">16</a>–<a href="#s20">20</a></sup></td><td>Decide with counsel whether to list them at all. If you do, show identity data only.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Health, weight-loss or body-function claims</b>This includes softened "studied for…", "investigated for…" and "in preclinical models…" summaries.</td><td>Quoted as intended-use evidence in the Tex Peptides, NuScience, Peak Performance, Peptide Partners and Summit letters.<sup><a href="#s12">12</a>,<a href="#s16">16</a>–<a href="#s19">19</a></sup></td><td>Product pages carry identity data only: name, sequence, formula, molecular weight, CAS number, purity, storage and the COA.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>BAC water or "reconstitution solution" sold with peptides</b>This also covers bundles, add-ons and kits.</td><td>Listed as an unapproved drug in its own right in the Tex, NuScience and Peptide Partners letters. Also cited in the March 2026 batch and Lilly's complaint.<sup><a href="#s1">1</a>,<a href="#s14">14</a>,<a href="#s16">16</a>,<a href="#s17">17</a>,<a href="#s19">19</a></sup></td><td>Remove bundles, add-ons and cross-sells. <span class="inf">Syringes weren't named in the letters reviewed. We'd still keep injection supplies off a research store.</span></td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Brand names and "same as" claims</b>Mounjaro, Zepbound, Foundayo, Ozempic, Wegovy. Also "generic" and "alternative to" pages.</td><td>The FDA letter to GLP-1 Solution (misbranding). Lilly's 2023–24 trademark suits and the Totality settlement.<sup><a href="#s8">8</a>,<a href="#s9">9</a>,<a href="#s13">13</a></sup></td><td>Remove brand names, comparisons and "alternative" landing pages, including pages named after rival vendors.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Trial results as selling points</b>Weight-loss percentages, "beats tirzepatide".</td><td>Lilly v. Lone Star ¶¶48–49 (Phase 2 comparison). The Royal Peptides comparison page.<sup><a href="#s1">1</a>,<a href="#s20">20</a></sup></td><td>Remove them. Don't link product pages to clinical-trial headlines.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Owner, affiliate or influencer posts about personal use</b></td><td>The founder's TikTok body-fat posts (Lone Star ¶57). Summit's Facebook weight-loss post. Influencers acting as sales affiliates.<sup><a href="#s1">1</a>,<a href="#s12">12</a>,<a href="#s27">27</a></sup></td><td>Audit social accounts. Use affiliate terms that ban human-use content, and review posts every month.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>SARMs listings</b>Andarine, ostarine (MK-2866), ligandrol (LGD-4033) and similar.</td><td>FDA letter to Pinnacle Peptides (Dec 2025). Paradigm Peptides: products sold as SARMs contained testosterone.<sup><a href="#s24">24</a>,<a href="#s32">32</a></sup></td><td>Remove them, or decide with counsel whether to list them at all.</td></tr>
+            <tr class="high"><td><span class="sev high">High</span></td><td><b>Clinics, med spas or pharmacies buying RUO products</b>This includes clinic or provider pricing and "for compounding" programs.</td><td>Ohio Board of Pharmacy (Dec 2025), Alabama Medical Board (Jun 2026) and Kentucky Board of Pharmacy (Nov 2026). Lilly suits against a med spa and a clinic.<sup><a href="#s2">2</a>,<a href="#s5">5</a>,<a href="#s23">23</a>,<a href="#s30">30</a></sup></td><td>Drop clinic, provider and compounding programs. Keep research sales fully separate from any clinical practice, and have a lawyer review the setup.</td></tr>
+            <tr class="med"><td><span class="sev med">Medium</span></td><td><b>Code names and nicknames</b>"GLP-3 RT", "GLP-1 S", "Reta", blend names like "BIMORELIN".</td><td>The FDA printed the real name beside each one.<sup><a href="#s16">16</a>–<a href="#s20">20</a></sup></td><td>Use the real chemical name, or don't list the item. This is rated medium because the name isn't the violation. The product is (see retatrutide and semaglutide/tirzepatide above).</td></tr>
+            <tr class="med"><td><span class="sev med">Medium</span></td><td><b>Consumer-retail signals</b>A 21+ age gate as the only buyer check, fast home shipping.</td><td>Lilly v. Lone Star ¶¶12, 50: an age gate read as proof of a consumer audience.<sup><a href="#s1">1</a></sup></td><td>Qualify buyers at checkout: organization, research purpose, a per-order attestation, and review of unusual orders. <span class="inf">Our inference: subscriptions, consumer loyalty points and "stacks" send the same signal.</span></td></tr>
+            <tr class="med"><td><span class="sev med">Medium</span></td><td><b>Community channels and support chats that discuss dosing</b></td><td>Lilly cites Reddit dosing threads as evidence of the market. FDA's intended-use rule weighs statements and the circumstances of sale.<sup><a href="#s1">1</a>,<a href="#s28">28</a></sup></td><td>Set moderation rules for Discord, Telegram and forums. Agents decline and log dosing questions.</td></tr>
+            <tr class="med"><td><span class="sev med">Medium</span></td><td><b>Claims that a peptide is "now legal"</b>Citing the HHS policy, the 503A list or "HHS-approved" on a store page.</td><td>The HHS policy covers only licensed compounding and creates no rights. Kentucky refused to follow it.<sup><a href="#s29">29</a>,<a href="#s30">30</a></sup></td><td>Keep regulatory-status claims off product, blog and FAQ pages. <span class="inf">Our inference: no action has cited this wording yet.</span></td></tr>
+            <tr class="med"><td><span class="sev med">Medium</span></td><td><b>Payment, platform or shipping shut-off</b></td><td>Lilly's public request that card networks, processors, platforms and shippers cut sellers off.<sup><a href="#s3">3</a>,<a href="#s4">4</a></sup></td><td>Describe the business accurately and keep the site clean before processor reviews. Have a backup payment plan.</td></tr>
+            <tr class="low"><td><span class="sev low">Low</span></td><td><b>Missing or weak RUO statement</b></td><td>Every letter quotes the disclaimer and rejects it.<sup><a href="#s12">12</a>–<a href="#s20">20</a></sup></td><td>Keep a clear research-use statement on product pages, checkout, labels and invoices. It's necessary, but it doesn't protect you on its own.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="limits">
+      <h2 class="sec"><span class="n">05</span>What a website fix can't do</h2>
+      <div class="cant">
+        <p>The FDA decides whether a product is a drug by its <em>intended use</em>. It judges that from labelling, advertising, written or spoken statements, and the circumstances of the sale.<sup><a href="#s28">28</a></sup> That covers social posts, affiliate content, customer chats, community channels and who actually buys. Lilly's complaints use the same kinds of evidence, down to the founder's TikTok posts and Reddit dosing threads.<sup><a href="#s1">1</a></sup></p>
+        <p>A cleaner site removes the easiest evidence and the specific patterns cited in 2026. It doesn't make it lawful to sell a drug for human use. If customers buy these products to inject themselves, no wording or disclaimer changes that. That question belongs with a lawyer, before any rebuild.</p>
+      </div>
+    </section>
+
+    <section id="letter">
+      <h2 class="sec"><span class="n">06</span>If a warning letter arrives</h2>
+      <ol class="steps">
+        <li><div><strong>Note the deadline.</strong> Recent letters ask for a written response within 15 business days of receipt.<sup><a href="#s16">16</a></sup></div></li>
+        <li><div><strong>Call an FDA lawyer before you reply.</strong> The response is a legal document.</div></li>
+        <li><div><strong>Fix every cited item and keep dated before-and-after records.</strong> Letters ask for documentation of corrective steps.<sup><a href="#s12">12</a></sup></div></li>
+        <li><div><strong>Look beyond the website.</strong> Check social accounts, affiliates, email campaigns and community channels for the same claims.</div></li>
+        <li><div><strong>Don't treat it as routine.</strong> According to a law-firm account, the Paradigm Peptides owner had FDA letters in 2020 and 2022 before his prosecution.<sup><a href="#s23">23</a></sup></div></li>
+      </ol>
+    </section>
+
+    <section id="payments">
+      <h2 class="sec"><span class="n">07</span>Payments, platforms and shipping</h2>
+      <p>In August 2026 Lilly publicly asked card networks, payment processors, social and e-commerce platforms and shippers to cut off retatrutide sellers.<sup><a href="#s3">3</a>,<a href="#s4">4</a></sup> Lilly says it has flagged more than 14,000 websites, ads, posts and listings in over 100 countries. It has also referred more than 200 people and entities to regulators, licensing boards and law enforcement.<sup><a href="#s2">2</a></sup></p>
+      <p>The practical risk is an account closure from a processor or platform, with no court involved. Processors review merchant websites, so the same clean-up that lowers regulatory risk also helps here. Have a backup plan for taking payments.</p>
+    </section>
+
+    <section id="clinics">
+      <h2 class="sec"><span class="n">08</span>Clinics and med spas</h2>
+      <p>State boards are acting on their own. Ohio's Board of Pharmacy said in December 2025 that RUO-labelled medications are unlawful for prescriber clinics and med spas to possess. Alabama's Medical Board told physicians in June 2026 not to compound, administer or dispense research-grade peptides.<sup><a href="#s23">23</a></sup> In November 2026 Kentucky's Board of Pharmacy told pharmacies not to use "research use only" substances.<sup><a href="#s30">30</a></sup> Lilly has also sued a med spa and a weight-loss clinic.<sup><a href="#s2">2</a>,<a href="#s5">5</a></sup></p>
+      <p><strong>Context, not a safe harbor:</strong> in July 2026 an FDA advisory committee recommended adding BPC-157, KPV, TB-500, MOTS-c, Semax and Epitalon to the 503A bulks list.<sup><a href="#s22">22</a></sup> On October 28 HHS issued an interim policy not to prioritize enforcement against licensed pharmacies and physicians compounding those six.<sup><a href="#s29">29</a></sup> Neither applies to research-use sales, and the HHS policy says it creates no rights. Kentucky refused to follow it.<sup><a href="#s30">30</a></sup></p>
+    </section>
+
+    <section id="method">
+      <h2 class="sec"><span class="n">09</span>Method and limits</h2>
+      <ul class="tight">
+        <li>Read in full: Lilly's complaint against Lone Star Peptide, the FDA letters marked <span class="tag">primary</span> below, and the DOJ pages.</li>
+        <li>The October 2026 Lilly suits come from one law-firm alert. Lilly's own press release blocked automated reading, so its details come from news coverage.</li>
+        <li>We didn't check court dockets for rulings after the reported dates. Treat every "pending" as "pending as last reported".</li>
+        <li>Lines marked as our inference are judgment calls, not citations.</li>
+        <li>An enforcement-watch run on December 3 checked November 1 to December 3 for new actions. The brief includes only items we could source. Other reported dismissals and state notices are still unconfirmed and aren't listed here.</li>
+      </ul>
+    </section>
+
+    <section id="sources">
+      <h2 class="sec"><span class="n">10</span>Sources</h2>
+      <ol class="src">
+        <li id="s1"><span>Eli Lilly and Co. v. Lone Star Peptide Co. LLC, Complaint, S.D. Tex. (filed Aug 12, 2026). <a href="https://storage.courtlistener.com/recap/gov.uscourts.txsd.2103003/gov.uscourts.txsd.2103003.1.0.pdf">CourtListener PDF</a><span class="tag">primary</span></span></li>
+        <li id="s2"><span>BioPharma Dive, "Lilly files six lawsuits in bid to shut down 'black market' for retatrutide" (Aug 12, 2026). <a href="https://www.biopharmadive.com/news/lilly-lawsuit-retatrutide-black-market-obesity-drug/827659/">biopharmadive.com</a></span></li>
+        <li id="s3"><span>The Fashion Law, "Eli Lilly Is Busy Policing the Market for a Drug It Hasn't Launched" (Aug 2026). <a href="https://www.thefashionlaw.com/eli-lilly-is-already-policing-the-market-for-a-drug-it-hasnt-launched/">thefashionlaw.com</a></span></li>
+        <li id="s4"><span>Medical Daily, "Eli Lilly Presses Payment Processors and Social Platforms…" (Aug 25, 2026). <a href="https://www.medicaldaily.com/retatrutide-black-market-payment-processors-enforcement-gap-477686">medicaldaily.com</a></span></li>
+        <li id="s5"><span>Buchanan Ingersoll &amp; Rooney, "Eli Lilly's Retatrutide Lawsuits: What Pharmacies, Telemedicine Companies and Online Retailers Need to Know" (via Mondaq). <a href="https://www.mondaq.com/unitedstates/food-and-drugs-law/1858182/eli-lillys-retatrutide-lawsuits-what-pharmacies-telemedicine-companies-and-online-retailers-need-to-know">mondaq.com</a></span></li>
+        <li id="s6"><span>Mealey's, "Lilly Seeks Injunction Against Seller Of Purported Unapproved Retatrutide Products" (Nov 5, 2026). <a href="https://www.mealeys.com/mealeys/mealeys-drugs-devices/articles/2546668">mealeys.com</a></span></li>
+        <li id="s7"><span>BioSpace, "Lilly Ups Legal Offensive Against Tirzepatide Copycats as FDA Mulls Shortage Status" (Oct 2024). <a href="https://www.biospace.com/policy/lilly-ups-legal-offensive-against-tirzepatide-copycats-as-fda-mulls-shortage-status">biospace.com</a></span></li>
+        <li id="s8"><span>Fierce Pharma, "Eli Lilly inks settlement with med spa selling knockoff Mounjaro, Zepbound". <a href="https://fiercepharma.com/pharma/eli-lilly-inks-settlement-med-spa-selling-knockoff-mounjaro-zepbound">fiercepharma.com</a></span></li>
+        <li id="s9"><span>Becker's Hospital Review, "Eli Lilly sues spas, clinics over Mounjaro copycats". <a href="https://www.beckershospitalreview.com/legal-regulatory-issues/eli-lilly-sues-spas-clinics-over-mounjaro-copycats.html">beckershospitalreview.com</a></span></li>
+        <li id="s10"><span>Pharmaceutical Technology, "Eli Lilly Sues Mochi Health Over Tirzepatide Claims" (2025). <a href="https://www.pharmaceutical-technology.com/news/eli-lilly-sues-mochi-health-and-others-for-deceptive-tirzepatide-marketing/">pharmaceutical-technology.com</a></span></li>
+        <li id="s11"><span>MLex, "Eli Lilly Weight Drug TM Deal Too Secretive, Ind. Judge Says" (Jun 2026). <a href="https://www.mlex.com/healthcare-authority/articles/2491662/eli-lilly-weight-drug-tm-deal-too-secretive-ind-judge-says">mlex.com</a></span></li>
+        <li id="s12"><span>FDA Warning Letter, Summit Research Peptides (Dec 10, 2024). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/summit-research-peptides-695607-12102024">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s13"><span>FDA Warning Letter, GLP-1 Solution (Sep 9, 2025). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/glp-1-solution-715883-09092025">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s14"><span>RAPS, "FDA warning letters target marketers of unapproved weight loss drugs" (Apr 7, 2026). <a href="https://www.raps.org/resource/fda-warning-letters-target-marketers-of-unapproved-weight-loss-drugs.html">raps.org</a></span></li>
+        <li id="s15"><span>FDA Warning Letter, Wholesale Peptide (Jun 17, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/wholesale-peptide-729447-06172026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s16"><span>FDA Warning Letter, TXP Innovations LLC dba Tex Peptides (Aug 24, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/txp-innovations-llc-dba-tex-peptides-735067-08242026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s17"><span>FDA Warning Letter, NuScience Peptides LLC (Aug 24, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/nuscience-peptides-llc-733652-08242026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s18"><span>FDA Warning Letter, Peak Performance Peptides (Aug 24, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/peak-performance-peptides-735127-08242026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s19"><span>FDA Warning Letter, Peptide Partners LLC (Aug 24, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/peptide-partners-llc-735063-08242026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s20"><span>FDA Warning Letter, Royal Peptides LLC (Aug 24, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/royal-peptides-llc-734884-08242026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s21"><span>Kelley Drye, "FDA Turns Up the Heat on GLP-1 Dupes Sold 'For Research Use Only'" (Apr 8, 2026). <a href="https://www.kelleydrye.com/viewpoints/blogs/ad-law-access/fda-turns-up-the-heat-on-glp-1-dupes-sold-for-research-use-only-finds-intended-use-suggests-otherwise">kelleydrye.com</a></span></li>
+        <li id="s22"><span>ArentFox Schiff, "RUO-ined: Five Peptide Vendors Learn That 'Research Use Only' Is Not a Legal Strategy" (Sep 18, 2026). <a href="https://www.afslaw.com/perspectives/alerts/ruo-ined-five-peptide-vendors-learn-research-use-only-not-legal-strategy">afslaw.com</a></span></li>
+        <li id="s23"><span>McDermott, "Federal regulators and state boards crack down on RUO peptides" (Sep 24, 2026). <a href="https://mcdermottlaw.com/insights/federal-regulators-and-state-boards-crack-down-on-ruo-peptides">mcdermottlaw.com</a></span></li>
+        <li id="s24"><span>U.S. Attorney's Office, N.D. Ind., United States v. Matthew Kawa (Paradigm Peptides). <a href="https://www.justice.gov/usao-ndin/united-states-v-matthew-kawa">justice.gov</a><span class="tag">primary</span></span></li>
+        <li id="s25"><span>U.S. Attorney's Office, W.D. Mich., Piper sentencing release (Jul 23, 2026). <a href="https://www.justice.gov/usao-wdmi/pr/2026_0723_Piper_Sentencing_PR">justice.gov</a></span></li>
+        <li id="s26"><span>U.S. Attorney's Office, D. Utah, "Utah-licensed osteopathic physician indicted for allegedly receiving misbranded drugs from China" (Apr 2026). <a href="https://www.justice.gov/usao-ut/pr/utah-licensed-osteopathic-physician-indicted-allegedly-receiving-misbranded-drugs-china">justice.gov</a></span></li>
+        <li id="s27"><span>Public Citizen, Retatrutide report (Jun 2026). <a href="https://www.citizen.org/wp-content/uploads/Retatrutide-Report.pdf">citizen.org PDF</a></span></li>
+        <li id="s28"><span>21 CFR 201.128, "Meaning of intended uses". <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-C/part-201/subpart-E/section-201.128">ecfr.gov</a></span></li>
+        <li id="s29"><span>HHS, "Enforcement Discretion Policy Regarding 503A Compounding Using Certain Peptide Bulk Drug Substances," Federal Register, Oct 30, 2026 (FR Doc. 2026-22192). <a href="https://govinfo.gov/content/pkg/FR-2026-10-30/html/2026-22192.htm">govinfo.gov</a><span class="tag">primary</span></span></li>
+        <li id="s30"><span>Polsinelli, "Kentucky Holds the Line on Peptide Compounding" (Nov 20, 2026). <a href="https://www.polsinelli.com/publications/kentucky-holds-the-line-on-peptide-compounding">polsinelli.com</a></span></li>
+        <li id="s31"><span>FDA Warning Letter, Prime Sciences (Mar 31, 2026). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/prime-sciences-721805-03312026">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s32"><span>FDA Warning Letter, Pinnacle Professional Research dba Pinnacle Peptides (Dec 12, 2025). <a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pinnacle-professional-research-dba-pinnacle-peptides-719337-12122025">fda.gov</a><span class="tag">primary</span></span></li>
+        <li id="s33"><span>The RX Index, "Lilly Retatrutide Lawsuits: Who Was Sued and What Changed". <a href="https://therxindex.com/guides/lilly-retatrutide-lawsuits/">therxindex.com</a></span></li>
+      </ol>
+    </section>
+
+    <footer>
+      Research summary prepared by PepScrub, December 3, 2026. Not legal advice and not affiliated with Eli Lilly and Company or the FDA. Mounjaro, Zepbound and Foundayo are trademarks of Eli Lilly and Company. Ozempic and Wegovy are trademarks of Novo Nordisk. Company names come from public FDA letters, court filings and news reports. A warning letter or lawsuit is an allegation, not a finding of guilt.
+    </footer>
+  </main>
+</div>
+
+
+</body>
+</html>

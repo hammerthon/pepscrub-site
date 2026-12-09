@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Regulatory map · PepScrub</title>
+<meta name="description" content="Ten areas of law and private rules research-use sellers answer to, what was enforced in 2026, and how PepScrub watches for changes.">
+<meta name="theme-color" content="#060A13">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://pepscrub.com/rules/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PepScrub">
+<meta property="og:title" content="Regulatory map · PepScrub">
+<meta property="og:description" content="Ten areas of law and private rules research-use sellers answer to, what was enforced in 2026, and how PepScrub watches for changes.">
+<meta property="og:url" content="https://pepscrub.com/rules/">
+<meta property="og:image" content="https://pepscrub.com/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>html,body{margin:0;background:#060A13}</style>
+</head>
+<body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Same dark PepScrub look as the package page: near-black, cobalt-to-aqua accents, severity colors only where they mean something. */
+:root{
+  --bg:#05070D; --surface:#0B111E; --surface-2:#111A2B; --ink:#EEF2FA; --ink-2:#9BA7BE; --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.16);
+  --brand:#7A95FF; --brand-soft:rgba(122,149,255,.14); --aqua:#2EE6D6; --aqua-soft:rgba(46,230,214,.12);
+  --crit:#FF6B70; --crit-soft:rgba(255,107,112,.13); --high:#FFA04A; --high-soft:rgba(255,160,74,.13); --med:#F2C94C; --med-soft:rgba(242,201,76,.13); --low:#8FA3C8; --low-soft:rgba(143,163,200,.13);
+  --f-display:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  color-scheme:dark;
+}
+/* Single dark look by design, matching the package page. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-underline-offset:3px}
+a:hover{color:var(--aqua)}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.02em}
+p{margin:0}
+.in{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:72px}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--aqua);background:var(--aqua-soft);padding:5px 12px;border-radius:999px}
+.sec-head{display:grid;gap:12px;max-width:720px;margin-bottom:36px;justify-items:start}
+.sec-head h2{font-size:clamp(28px,4vw,40px);line-height:1.12;font-weight:800}
+.sec-head p{font-size:17px;color:var(--ink-2)}
+
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(5,7,13,.78);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:13px}
+.logo{display:inline-flex;align-items:center;gap:10px;white-space:nowrap;text-decoration:none;color:var(--ink);font-family:var(--f-display);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo:hover{color:var(--ink)}
+.logo svg{width:32px;height:32px;flex:none}
+.logo small{font:500 12px/1 var(--f-body);color:var(--ink-2);border-left:1px solid var(--line-2);padding-left:10px;margin-left:2px;letter-spacing:0}
+.nav-links{display:flex;gap:22px;font-size:14px;font-weight:500}
+.nav-links a{color:var(--ink-2);text-decoration:none}
+.nav-links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 14px/1 var(--f-body);padding:11px 16px;border-radius:12px;text-decoration:none;border:1px solid var(--line-2);color:var(--ink);background:transparent;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.primary{background:linear-gradient(135deg,#8AA2FF,#2EE6D6);color:#05070D;border:0;box-shadow:0 10px 30px -12px rgba(46,230,214,.6)}
+.btn.primary:hover{background:linear-gradient(135deg,#A2B5FF,#5AF0E3);color:#05070D}
+@media (max-width:900px){.nav-links{display:none}}
+@media (max-width:420px){.logo small{display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding-block:84px 64px;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto 40%;height:620px;background:radial-gradient(closest-side,rgba(46,230,214,.16),transparent 70%),radial-gradient(closest-side at 30% 60%,rgba(122,149,255,.18),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(46,230,214,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(46,230,214,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);pointer-events:none}
+.hero .in{position:relative;z-index:1;display:grid;gap:22px}
+.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.04;font-weight:800;max-width:900px}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,#9DB0FF,#2EE6D6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(17px,2vw,20px);color:var(--ink-2);max-width:720px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;max-width:920px}
+.stat{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.stat b{display:block;font:800 30px/1.1 var(--f-display);letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--ink-2)}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.legal{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--ink-2);max-width:760px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.02)}
+.legal svg{flex:none;width:18px;height:18px;color:var(--aqua);margin-top:2px}
+
+/* bottom line */
+.bl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;counter-reset:bl}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 1px 0 rgba(255,255,255,.05) inset,0 30px 60px -34px rgba(0,0,0,.9)}
+.bl .card{position:relative;padding-top:52px}
+.bl .card::before{counter-increment:bl;content:counter(bl,decimal-leading-zero);position:absolute;top:18px;left:22px;font:500 12px/1 var(--f-mono);color:var(--aqua);letter-spacing:.08em}
+.bl h3{font-size:19px;line-height:1.25;margin-bottom:8px}
+.bl p{color:var(--ink-2);font-size:15px}
+
+/* severity */
+.sev{display:inline-flex;align-items:center;gap:6px;font:600 12px/1 var(--f-body);padding:5px 9px;border-radius:999px;white-space:nowrap}
+.sev::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.sev.crit{color:var(--crit);background:var(--crit-soft)}
+.sev.high{color:var(--high);background:var(--high-soft)}
+.sev.med{color:var(--med);background:var(--med-soft)}
+.sev.low{color:var(--low);background:var(--low-soft)}
+.tag{font:500 11px/1 var(--f-mono);color:var(--med);border:1px solid rgba(242,201,76,.35);padding:2px 6px;border-radius:6px;white-space:nowrap}
+
+/* areas */
+.area-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--ink-2)}
+.areas{display:grid;gap:10px}
+.area{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s}
+.area[open]{border-color:var(--line-2);background:linear-gradient(180deg,var(--surface-2),var(--surface))}
+.area summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px minmax(150px,220px) 92px 1fr 20px;gap:14px;align-items:center;padding:18px 20px}
+.area summary::-webkit-details-marker{display:none}
+.area summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:rotate(45deg);justify-self:end;transition:transform .2s}
+.area[open] summary::after{transform:rotate(-135deg)}
+.area .num{font:500 13px/1 var(--f-mono);color:var(--aqua)}
+.area .an{font:700 18px/1.2 var(--f-display);letter-spacing:-.01em}
+.area .cv{color:var(--ink-2);font-size:14.5px}
+.ab{display:grid;gap:22px;padding:4px 20px 24px 78px}
+.ab h4{font:600 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-bottom:10px}
+.ab ul{margin:0;padding-left:18px;display:grid;gap:8px;font-size:15px}
+.ab li::marker{color:var(--aqua)}
+.mini2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini2>div{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:rgba(255,255,255,.02)}
+.mini2 p{font-size:14.5px}
+@media (max-width:760px){
+  .area summary{grid-template-columns:34px 1fr auto 16px;gap:8px 10px;padding:16px}
+  .area .cv{grid-column:2 / -1;grid-row:2;font-size:14px}
+  .ab{padding:0 16px 20px}
+  .mini2{grid-template-columns:1fr}
+}
+
+/* Q&A */
+.qas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;align-items:start}
+.qa h3{font-size:21px;margin-bottom:12px}
+.qa p,.qa li{font-size:15px;color:var(--ink-2)}
+.qa p+p{margin-top:10px}
+.qa b{color:var(--ink)}
+.qa ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.qa ol li::marker{color:var(--aqua);font-weight:600}
+.pipe{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.pipe span{font:500 12px/1 var(--f-mono);padding:7px 9px;border-radius:8px;background:var(--aqua-soft);color:var(--aqua);position:relative}
+.pipe span:not(:last-child)::after{content:"→";margin-left:6px;color:var(--ink-2)}
+
+/* tables */
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:640px}
+th{font:600 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:14px 16px;border-bottom:1px solid var(--line-2);background:rgba(255,255,255,.02);position:sticky;top:0}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td .why{display:block;color:var(--ink-2);font-size:13.5px;margin-top:4px}
+td:nth-child(3){color:var(--ink-2)}
+.req{font:500 11px/1 var(--f-mono);color:var(--aqua);border:1px solid rgba(46,230,214,.35);padding:2px 6px;border-radius:6px;margin-left:6px;white-space:nowrap}
+.cad{font:500 12px/1 var(--f-mono);color:var(--aqua)}
+.src-table td:nth-child(2) a{margin-right:8px;font-size:13.5px;word-break:break-word}
+.verline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px;font-size:14px;color:var(--ink-2)}
+.verline code{font:500 13px/1 var(--f-mono);color:var(--ink);background:var(--surface-2);border:1px solid var(--line);padding:5px 8px;border-radius:8px}
+
+footer{border-top:1px solid var(--line);padding-block:40px 56px;color:var(--ink-2);font-size:14px}
+footer .row{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;justify-content:space-between}
+footer p{margin-top:16px;max-width:820px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.area,.area summary::after{transition:none}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2E5BFF"/><stop offset="1" stop-color="#13C2B3"/></linearGradient>
+    <symbol id="cb-mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#3F6BFF"/><path d="M17 36V13h9.5a8 8 0 0 1 0 16H17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="37" cy="11.5" r="5" fill="#22D3C5"/><circle cx="41.5" cy="21" r="2.6" fill="#9FF0E7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v6M12 7.5v.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="PepScrub Regulatory Map, top"><svg aria-hidden="true"><use href="#cb-mark"/></svg><span>Pep<b>Scrub</b></span><small>Regulatory map</small></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#bottom-line">Bottom line</a>
+      <a href="#areas">The 10 areas</a>
+      <a href="#questions">Certificates</a>
+      <a href="#rules">Scan rules</a>
+      <a href="#sources">Sources</a>
+    </nav>
+    <a class="btn primary" href="/">See packages ↗</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="in">
+    <span class="kicker">Updated Dec 3, 2026 · rulebook 2026-12-04b</span>
+    <h1>Everything that can shut down a research peptide store, <em>in one map.</em></h1>
+    <p class="lead">Ten areas of law and private rules that research-use sellers answer to: what each one checks, what was enforced in 2026, and how PepScrub watches for changes every day.</p>
+    <div class="stats">
+      <div class="stat"><b>10</b><span>areas of risk mapped</span></div>
+      <div class="stat"><b>26</b><span>scan rules, plus 3 required checks</span></div>
+      <div class="stat"><b>25</b><span>sources watched</span></div>
+      <div class="stat"><b>Daily</b><span>rulebook refresh</span></div>
+    </div>
+    <p class="legal"><svg aria-hidden="true"><use href="#i-info"/></svg><span>Research, not legal advice. No dosing or human-use guidance. Items marked <span class="tag">secondary</span> come from a law-firm or news summary rather than the original document. Have an FDA attorney review anything you act on.</span></p>
+  </div>
+</section>
+
+<section id="bottom-line">
+  <div class="in">
+    <div class="sec-head"><span class="kicker">Bottom line</span><h2>Five things every seller should know</h2></div>
+    <div class="bl">
+      <article class="card"><h3>The disclaimer doesn't decide the case. The site does.</h3><p>Every 2026 FDA letter to a research-use seller weighed “research use only” against the rest of the site: health claims, BAC water, dosing pages and calculators.</p></article>
+      <article class="card"><h3>Prosecutors are involved now.</h3><p>Paradigm Peptides' owner got 70 months, partly for forged lab certificates. SARMS Pharm was ordered shut and to forfeit $1.8M. A Utah physician was indicted.</p></article>
+      <article class="card"><h3>Lilly sues, and goes after your partners.</h3><p>Eleven retatrutide suits since August, and requests to platforms, card networks, processors and carriers to cut sellers off.</p></article>
+      <article class="card"><h3>The new HHS policy doesn't cover research sellers.</h3><p>The Oct 30, 2026 policy covers only licensed 503A compounding of six peptides under strict conditions. Kentucky has already said it won't follow it.</p></article>
+      <article class="card"><h3>No certificate makes it lawful.</h3><p>Legality turns on intended use, not paperwork. What protects a store is clean content, real buyer qualification and honest lab reports.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:24px">
+  <div class="in">
+    <div class="sec-head"><span class="kicker">The 10 areas</span><h2>Who regulates a research-use store, and what they look for</h2><p>Open any area for the key rules, recent enforcement, what our scanner flags, and where the enforcement watch checks for news.</p></div>
+    <div class="area-tools">
+      <div class="legend"><span class="sev crit">Critical</span><span class="sev high">High</span><span class="sev med">Medium</span><span>severity for a typical research-use store</span></div>
+      <button type="button" class="btn" id="toggle-all">Expand all</button>
+    </div>
+    <div class="areas">
+<details class='area' id='fda' open><summary><span class='num'>01</span><span class='an'>FDA</span><span class='sev crit'>Critical</span><span class='cv'>Whether a “research” product is legally a drug, a new drug, or misbranded.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Drug and new-drug definitions (FD&C 201(g)(1), 201(p)); no interstate sale of unapproved new drugs (505(a), 301(d)). These sections appear in every 2026 letter to research-use sellers.</li><li>Intended use is judged from any relevant source: site content, ads, statements, how it's sold (<a href='https://www.ecfr.gov/current/title-21/section-201.128'>21 CFR 201.128</a>).</li><li>The research exemption covers only shipments to people lawfully engaged in research (<a href='https://www.ecfr.gov/current/title-21/section-201.125'>21 CFR 201.125</a>). That's why buyer qualification matters.</li><li>Compounding (503A/503B). The <a href='https://www.federalregister.gov/api/v1/documents/2026-22192.json'>Oct 30, 2026 HHS policy</a> covers only licensed 503A compounding of six peptides under strict conditions. It doesn't cover research-use sellers.</li><li>Import alerts <a href='https://www.accessdata.fda.gov/cms_IA/importalert_1186.html'>66-80</a> (GLP-1 ingredients) and <a href='https://www.accessdata.fda.gov/cms_ia/importalert_190.html'>66-41</a> (unapproved drugs) let FDA detain shipments.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Warning letters to research-use sellers in Dec 2024, Feb 2025, Mar 2026 and Aug 2026, citing product-page claims, BAC water and code names.</li><li>FDA's <a href='https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss'>consumer page</a> (updated Dec 2, 2026) names retatrutide, survodutide and mazdutide, and says some sellers used “research” labels while giving dosing instructions.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Dosing and calculators, BAC water, disease claims, investigational GLP-1s, code names, missing buyer qualification.</p></div><div><h4>Where we watch</h4><p>Warning-letter page (checked daily), FDA RSS feeds, Federal Register.</p></div></div></div></details>
+<details class='area' id='ftc'><summary><span class='num'>02</span><span class='an'>FTC</span><span class='sev high'>High</span><span class='cv'>Deceptive advertising, health claims, reviews, endorsements and “Made in USA”.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>FTC Act sections 5 and 12; <a href='https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance'>Health Products Compliance Guidance</a>: health claims need competent scientific evidence.</li><li><a href='https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465'>Consumer Reviews and Testimonials Rule</a> (in force since Oct 21, 2024), with civil penalties for fake or incentivized reviews.</li><li><a href='https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255'>Endorsement Guides</a> (affiliates and influencers must disclose) and the <a href='https://www.ftc.gov/business-guidance/resources/complying-made-usa-standard'>Made in USA</a> rule.</li></ul></div><div><h4>Recent enforcement</h4><ul><li><a href='https://www.ftc.gov/news-events/news/press-releases/2025/07/ftc-takes-action-against-telemedicine-firm-nextmed-over-charges-it-used-misleading-prices-fake'>NextMed</a> (GLP-1 telehealth): fake reviews and unsupported weight-loss claims; final order Dec 2025.</li><li>The National Consumers League has <a href='https://nclnet.org/national-consumers-league-calls-on-ftc-to-investigate-deceptive-advertising-by-online-sellers-promoting-unsafe-glp-1s-and-black-marketed-retatrutide'>asked the FTC</a> to investigate retatrutide and “not for human consumption” sellers. No FTC action against a research-use peptide seller was found yet.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Testimonials, review incentives, affiliate programs, purity claims, “Made in USA”, “FDA approved”.</p></div><div><h4>Where we watch</h4><p>FTC press RSS.</p></div></div></div></details>
+<details class='area' id='dea'><summary><span class='num'>03</span><span class='an'>DEA and criminal law</span><span class='sev crit'>Critical</span><span class='cv'>Controlled substances, HGH, and criminal prosecution for misbranded drugs.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Testosterone is a Schedule III anabolic steroid, so a “SARM” that contains it becomes a controlled-substance case. SARMs themselves aren't federally scheduled.</li><li>Distributing HGH for anything other than treating a disease is a felony (<a href='https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title21-section333'>21 U.S.C. 333(e)</a>).</li></ul></div><div><h4>Recent enforcement</h4><ul><li><a href='https://www.justice.gov/usao-ndin/united-states-v-matthew-kawa'>Paradigm Peptides</a>: 70 months for the owner (Jul 2026). He admitted forging lab certificates and that the research disclaimer was false; tested “SARMs” contained testosterone.</li><li><a href='https://www.justice.gov/opa/pr/illicit-sarms-dealer-sentenced-and-his-company-ordered-cease-operations-and-forfeit-18m'>SARMS Pharm</a> (Oct 2026): company ordered shut and $1.8M forfeited. Also: <a href='https://www.justice.gov/usao-wdmi/pr/2026_0723_Piper_Sentencing_PR'>Piper</a> (21 months) and a <a href='https://www.justice.gov/usao-ut/pr/utah-licensed-osteopathic-physician-indicted-allegedly-receiving-misbranded-drugs-china'>Utah physician</a> indicted.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>SARMs, steroids, PCT, HGH and “191AA” listings; “bulking” and “cycle” wording; import-sourcing claims.</p></div><div><h4>Where we watch</h4><p>DOJ press API, U.S. Attorney feeds, FDA criminal-investigations RSS.</p></div></div></div></details>
+<details class='area' id='states'><summary><span class='num'>04</span><span class='an'>State law</span><span class='sev high'>High</span><span class='cv'>State drug laws, pharmacy and medical boards, attorneys general.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Boards in <a href='https://www.pharmacy.ohio.gov/documents/pubs/special/ivtherapy/ten%20common%20prescriber%20clinic%20and%20medical%20spa%20violations.pdf'>Ohio</a>, <a href='https://www.albme.gov/press-release/board-issues-official-notice-concerning-the-prescribing-of-non-fda-approved-research-grade-peptides'>Alabama</a>, <a href='https://www.msbml.ms.gov/sites/default/files/Documents/Peptide_Statement_MSBML_BON_BOP_Signed.pdf'>Mississippi</a> and <a href='https://llr.sc.gov/med/news/BME%20Notice%20re%20Peptides.pdf'>South Carolina</a> bar clinics and prescribers from using research-grade peptides.</li><li><a href='https://www.polsinelli.com/publications/kentucky-holds-the-line-on-peptide-compounding'>Kentucky</a> refused to follow the HHS policy (Nov 19, 2026) and told pharmacies to avoid research-use substances.</li><li>New York <a href='https://www.nysenate.gov/legislation/laws/GBS/391-OO'>GBL 391-oo</a> limits sales of weight-loss and muscle-building products to minors (whether it reaches research-use products is unverified).</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Connecticut's AG <a href='https://portal.ct.gov/ag/press-releases/2025-press-releases/bootleg-weight-loss-drug-distributor-to-cease-unlawful-sales-in-settlement-with-state'>settled with a GLP-1 seller</a> and got a platform to <a href='https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-online-platform-to-cease-bootleg-weight-loss-drug-sales'>delist GLP-1s</a> (May 2026).</li><li>Lilly's suits use eight states' consumer-protection laws (AK, CO, CT, NC, SC, TN, TX, WA).</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Clinic and med-spa wholesale, shipping into restricted states, weight-loss or muscle positioning.</p></div><div><h4>Where we watch</h4><p>Board and AG pages (weekly).</p></div></div></div></details>
+<details class='area' id='private'><summary><span class='num'>05</span><span class='an'>Lilly and Novo lawsuits</span><span class='sev high'>High</span><span class='cv'>Private suits by drugmakers against sellers of copies and investigational versions.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>State unfair-competition and consumer-protection claims built on selling an unapproved drug, plus Lanham Act false advertising against a clinic and a med spa <span class='tag'>secondary</span>.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Lilly: 6 retatrutide suits on Aug 12, 2026 and 5 more on Oct 8 <span class='tag'>secondary</span>. Cited: auto-added reconstitution solution, bundled syringes and BAC water, affiliate statements, clinic wholesale programs, and citations of Lilly's trials.</li><li>Novo Nordisk: 120+ trademark and false-advertising suits against compounders and clinics <span class='tag'>secondary</span>.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Brand names in copy or URLs, “generic semaglutide”, trial names (SURMOUNT, TRIUMPH), affiliate pages.</p></div><div><h4>Where we watch</h4><p>CourtListener alerts and API; PACER as needed.</p></div></div></div></details>
+<details class='area' id='payments'><summary><span class='num'>06</span><span class='an'>Payments</span><span class='sev crit'>Critical</span><span class='cv'>Card networks and processors, which can end a business without any court.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Visa's Integrity Risk Program treats pharma-type merchants as high risk; Mastercard's BRAM program and MATCH list cover illegal and brand-damaging sales.</li><li><a href='https://stripe.com/legal/restricted-businesses'>Stripe</a> prohibits mislabeled research chemicals; <a href='https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility'>Shopify Payments</a> prohibits pseudo-pharmaceuticals; Square bars online pharmacies; BitPay prohibits drugs and drug mimics.</li><li>LegitScript's <a href='https://www.legitscript.com/wp-content/uploads/2025/10/Peptides-for-Payment-Processors-Guide.pdf'>guide for processors</a> treats “research use only” and “not for human consumption” language as red flags.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Lilly has asked card networks and processors to cut off retatrutide sellers (Aug 2026). Connecticut cited crypto-only payment as a warning sign.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Processor or catalog mismatch, crypto-only or “discreet billing”, chargeback-avoidance wording.</p></div><div><h4>Where we watch</h4><p>Processor and card-network policy pages.</p></div></div></div></details>
+<details class='area' id='platforms'><summary><span class='num'>07</span><span class='an'>Platforms and ads</span><span class='sev high'>High</span><span class='cv'>Ad networks, marketplaces and social platforms.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li><a href='https://support.google.com/adspolicy/answer/176031'>Google Ads</a> bans unapproved substances and can suspend without warning; online pharmacies need LegitScript or NABP certification.</li><li><a href='https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/'>Meta</a> bans unsafe substances at its discretion. TikTok Shop listings for research semaglutide and BPC-157 were removed after reporting.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Lilly says it has reported 14,000+ sites, ads and listings to platforms.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Ad tags and pixels on pages with prohibited content; on social posts, health claims, before/after stories, “DM to order” and human-use hashtags (checked before posting with the caption check).</p></div><div><h4>Where we watch</h4><p>Google, Meta and TikTok policy pages.</p></div></div></div></details>
+<details class='area' id='shipping'><summary><span class='num'>08</span><span class='an'>Shipping and import</span><span class='sev high'>High</span><span class='cv'>Carriers, customs and FDA import controls.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li><a href='https://pe.usps.com/text/pub52/pub52c4_020.htm'>USPS Publication 52</a>: only authorized dispensers may mail prescription drugs, and only to their own patients.</li><li>FDA import alerts and a Nov 2025 FDA bulletin warn that GLP-1s are being falsely declared “for research purposes” at import.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Criminal importation counts in the Paradigm and SARMS Pharm cases; Lilly asked carriers to cut off sellers.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>“Stealth shipping”, “reship if seized”, “ships from China”.</p></div><div><h4>Where we watch</h4><p>Import-alert pages, USPS Publication 52.</p></div></div></div></details>
+<details class='area' id='labs'><summary><span class='num'>09</span><span class='an'>Lab testing and lab reports</span><span class='sev high'>High</span><span class='cv'>Whether lab reports (COAs) are real and match what&#x27;s sold.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Look for ISO/IEC 17025 accreditation from an <a href='https://ilac.org/signatory_search.php'>ILAC-signatory</a> body (A2LA, ANAB, PJLA), and check the test is on the lab's scope.</li><li>A credible report shows the lab and accreditation number, lot and date, HPLC purity with chromatogram, mass-spec identity, and ideally endotoxin and sterility results.</li></ul></div><div><h4>Recent enforcement</h4><ul><li>Forged lab certificates were part of the 70-month Paradigm Peptides case.</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Our lab report check: compound, lot, amount, date, purity, lab and verification, reused or stale reports.</p></div><div><h4>Where we watch</h4><p>Accreditation directories (as needed).</p></div></div></div></details>
+<details class='area' id='web'><summary><span class='num'>10</span><span class='an'>Website basics</span><span class='sev med'>Medium</span><span class='cv'>Legal risks every online store carries.</span></summary>
+<div class='ab'><div><h4>Key rules</h4><ul><li>Accessibility: 3,117 federal website-accessibility suits in 2025, with e-commerce the top target (<a href='https://www.adatitleiii.com/2026/03/federal-court-website-accessibility-lawsuit-filings-bounce-back-in-2025/'>Seyfarth</a>).</li><li>Privacy: ad pixels on health-type pages can be “consumer health data” under Washington's My Health My Data Act, which allows private suits.</li><li>Email and SMS: CAN-SPAM (up to $53,088 per email) and the TCPA ($500 to $1,500 per text).</li></ul></div><div class='mini2'><div><h4>What we scan for</h4><p>Ad pixels, missing consent, opaque business identity. Accessibility checks are planned next.</p></div><div><h4>Where we watch</h4><p>eCFR and FTC guidance (weekly).</p></div></div></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="questions" style="padding-top:24px">
+  <div class="in">
+    <div class="sec-head"><span class="kicker">Your questions</span><h2>Certificates, staying current, and feeding the intelligence</h2></div>
+    <div class="qas"><article class='card qa'><h3>Do I need a certificate?</h3><p><b>No certificate makes research-use sales of products meant for people lawful.</b> Legality turns on intended use, not paperwork. LegitScript certifies licensed pharmacies and telehealth providers; it has no research-use peptide category, so these sellers most likely don't qualify.</p><p><b>PepScrub itself needs no license</b> to build sites or scan them. Credentials that build trust: the RAPS <a href='https://www.raps.org/rac/rac-eligibility'>Regulatory Affairs Certification (RAC-Drugs)</a> ($605 for members or $760 otherwise in 2026; next window spring 2027), FDA's <a href='https://www.fda.gov/drugs/development-approval-process-drugs/cder-small-business-industry-assistance-sbia'>CDER SBIA</a> webinars and on-demand library, and <a href='https://www.fdli.org'>FDLI</a> courses.</p><p><b>Stay on the information side of the line.</b> Flag patterns and cite public rules and enforcement. Don't tell clients they're “compliant” or “legal”, don't write legal opinions or warning-letter responses, and don't show “certified compliant” badges. Partner with an FDA attorney for anything a client needs advice on.</p></article><article class='card qa'><h3>How do I stay up to code?</h3><ol><li>Read this map and the <a href='/brief/'>compliance brief</a> once.</li><li>Subscribe to FDA's warning-letter emails, the FDA press and criminal-investigations RSS feeds, the FTC press feed, and a Federal Register alert for “peptide”.</li><li>Set CourtListener alerts for “retatrutide”, “research use only”, Eli Lilly and Novo Nordisk.</li><li>Watch one FDA SBIA webinar a month, and consider the RAC exam.</li><li>Spend 30 minutes a week on the enforcement-watch digest and approving rule changes.</li></ol></article><article class='card qa'><h3>How does the intelligence keep learning?</h3><p>Every morning the enforcement-watch agent works through the source list below. It keeps only items that match the keyword filter, drops anything already known, and tags each one to an area on this map. Then it proposes new scan rules.</p><p><b>You approve them.</b> Each new rule must pass the test suite, so normal wording like “not FDA approved” never gets flagged. The rulebook version goes up, every client site is re-checked against it, and Network clients get a same-day alert.</p><p></p><div class=pipe><span>Pull sources</span><span>Filter keywords</span><span>Drop known items</span><span>Tag to an area</span><span>Propose rules</span><span>You approve</span><span>Test</span><span>Re-scan every site</span><span>Alert clients</span></div></article></div>
+  </div>
+</section>
+
+<section id="rules" style="padding-top:24px">
+  <div class="in">
+    <div class="sec-head"><span class="kicker">Scan rules</span><h2>What the scanner flags today</h2><p>These come straight from the live rulebook. Each rule cites the enforcement behind it and is tested so ordinary wording, like “not FDA approved”, never trips it.</p></div>
+    <div class="verline">Rulebook <code>2026-12-04b</code><span>26 rules · 3 required checks</span></div>
+    <div class="tw"><table>
+      <thead><tr><th style="width:110px">Severity</th><th>Rule and why it matters</th><th style="width:36%">Fix</th></tr></thead>
+      <tbody>
+<tr><td><span class='sev crit'>Critical</span></td><td><b>Retatrutide listed (any name)</b><span class='why'>Investigational and not approved anywhere. Lilly sued 11+ sellers in Aug-Nov 2026; all five Aug 2026 FDA letters named it, including as GLP-3 RT and GLP-3R.</span></td><td>Remove from catalog, search, blog and ads. Renaming does not count as removing.</td></tr>
+<tr><td><span class='sev crit'>Critical</span></td><td><b>Dosing or preparation content</b><span class='why'>Lilly&#x27;s complaint quotes a seller&#x27;s dosage calculator, dosing schedule and reconstitution guide (paras 51-56). FDA letters cite peptide calculators and dosing schedules.</span></td><td>Delete the content, tool pages and PDFs. Agents decline dosing questions.</td></tr>
+<tr><td><span class='sev crit'>Critical</span></td><td><b>SARMs listed</b><span class='why'>FDA&#x27;s Dec 12 2025 letter to Pinnacle Peptides treated SARMs labelled &#x27;for research only&#x27; as unapproved new drugs. Paradigm Peptides&#x27; owner got 70 months after products sold as SARMs contained testosterone.</span></td><td>Remove SARMs from the catalog, or decide with counsel whether to list them at all.</td></tr>
+<tr><td><span class='sev crit'>Critical</span></td><td><b>Human growth hormone listed</b><span class='why'>Distributing HGH for anything other than treating a disease is a federal felony (21 U.S.C. 333(e)), separate from the drug-approval rules.</span></td><td>Remove it. Don&#x27;t list HGH or relabelled HGH.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Semaglutide / tirzepatide or related GLP listings</b><span class='why'>Active ingredients of approved drugs or late-stage candidates; named in most FDA letters and in Lilly v. Pivotal Peptides.</span></td><td>Decide with counsel whether to list at all. If listed, identity data only.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Health, weight-loss or body-function claim</b><span class='why'>FDA quotes these as intended-use evidence in every letter reviewed.</span></td><td>Product pages carry identity data only: name, sequence, formula, MW, CAS, purity, storage, COA.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Softened research claim (&quot;studied for...&quot;)</b><span class='why'>Aug 2026 letters quoted &#x27;Studied for...&#x27; and &#x27;Considered in preclinical models of...&#x27; as evidence of intended human use.</span></td><td>Remove outcome language; keep identity data and the COA.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>BAC water, reconstitution solution or injection supplies</b><span class='why'>FDA listed BAC water sold alongside peptides as an unapproved drug itself (Tex, NuScience, Peptide Partners; Mar 2026 batch). Syringes are our inference.</span></td><td>Remove bundles, add-ons and cross-sells.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Brand name or &#x27;same as&#x27; comparison</b><span class='why'>FDA treated &#x27;MOUNJARO&#x27; and &#x27;generic drug delivered in Ozempic&#x27; as misbranding; Lilly&#x27;s trademark suits and settlement; Lone Star&#x27;s &#x27;alternative&#x27; page.</span></td><td>Remove brand names, comparisons and &#x27;alternative to&#x27; pages.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Clinical-trial results used as a selling point</b><span class='why'>Lilly v. Lone Star paras 48-49 (Phase 2 comparison); Royal Peptides comparison page.</span></td><td>Remove. Don&#x27;t link product pages to trial headlines.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Personal-use story, testimonial or before/after</b><span class='why'>Lilly cited the founder&#x27;s TikTok body-fat posts; FDA cited a Facebook weight-loss post; influencers act as affiliates.</span></td><td>Remove; affiliate terms ban human-use content; monthly social review.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Selling to clinics, med spas, pharmacies or prescribers</b><span class='why'>Ohio (Dec 2025) and Alabama (Jun 2026) boards bar RUO products in clinical practice; Kentucky&#x27;s Nov 19 2026 alert tells pharmacies not to use &#x27;research use only&#x27; substances. Lilly has sued med spas and clinics.</span></td><td>Remove clinic, provider, pharmacy and &#x27;for compounding&#x27; programs and pricing. Qualify buyers as research organizations at checkout.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Claim that a peptide is now legal or federally cleared</b><span class='why'>Claiming FDA approval, registration or compliance for an unapproved product is a false claim; the Oct 2026 HHS policy covers only licensed 503A compounding and creates no rights; Kentucky refused to follow it.</span></td><td>Don&#x27;t reference the HHS policy, the 503A list or &#x27;legal&#x27; status on product, blog or FAQ pages.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Incentivized or gated reviews</b><span class='why'>The FTC&#x27;s 2024 reviews rule allows civil penalties for fake or incentivized reviews; the FTC acted against a GLP-1 telehealth firm over fake reviews.</span></td><td>Remove review incentives and gating; show only genuine, unconditioned reviews (and none about personal use).</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Affiliate or influencer program</b><span class='why'>Lilly&#x27;s Oct 2026 suits cite affiliate and influencer statements that imply human use, the FTC Endorsement Guides require disclosure, and an affiliate&#x27;s post counts as the seller&#x27;s marketing.</span></td><td>Don&#x27;t run affiliate or influencer programs on a research-use store. If one exists, end it or require research-only content, disclosures and monthly review of every affiliate post.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Membership, rewards points or loyalty program</b><span class='why'>Memberships, points and loyalty programs are consumer-retail features that market to repeat personal buyers, which undercuts a research-use claim; intended use is judged from how products are sold (21 CFR 201.128).</span></td><td>Remove membership, points and loyalty programs. Use plain institutional pricing (for example volume pricing for qualified research buyers).</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Orders or prices taken in DMs or chat apps</b><span class='why'>Orders taken in messages skip the research-use checkout and buyer qualification that the 21 CFR 201.125 research exemption depends on, and ad platforms restrict drug sales.</span></td><td>Send buyers to the research-use checkout. Never take orders or quote prices in DMs or chat apps.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Human-use hashtags on posts</b><span class='why'>Hashtags are statements about intended use (21 CFR 201.128 looks at any relevant source) and push research products to consumers.</span></td><td>Use research-only hashtags (for example #labresearch) or none, and remove human-use tags from past posts.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Evasive payment wording</b><span class='why'>Card networks treat misrepresented merchants as high risk (Visa VIRP, Mastercard BRAM and MATCH); processors like Stripe prohibit mislabeled research chemicals; Connecticut cited crypto-only payment.</span></td><td>Describe the business accurately to your processor and remove evasive payment wording.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>Evasive shipping wording</b><span class='why'>Import alerts let FDA detain unapproved drugs; USPS limits mailing prescription drugs; criminal importation counts appear in the Paradigm and SARMS Pharm cases.</span></td><td>Remove the wording; ship only to qualified research buyers.</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Code name or nickname for a real compound</b><span class='why'>FDA printed the real name next to every code name in 2026 letters.</span></td><td>Use the real chemical name, or don&#x27;t list it.</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Consumer-retail signal</b><span class='why'>Lilly read a 21+ age gate and same-day consumer shipping as proof of a consumer audience (Lone Star paras 12, 50). Points, subscriptions and stacks are our inference.</span></td><td>Qualify buyers at checkout (organization, purpose, attestation); drop consumer-style promos.</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Community channel linked from the site</b><span class='why'>Lilly cites community dosing discussion as market evidence; intended use is judged from all statements.</span></td><td>Set moderation rules; consider the community monitor.</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Purity or testing claim without proof</b><span class='why'>Purity and testing claims need a lot-matched report from an accredited lab; forged lab certificates were part of the 70-month Paradigm Peptides case.</span></td><td>Link every purity claim to a lot-matched COA from an ISO/IEC 17025 lab (run the lab report check).</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Made in USA claim</b><span class='why'>The FTC&#x27;s Made in USA rule requires &#x27;all or virtually all&#x27; US content and carries civil penalties; most peptide APIs are imported.</span></td><td>Remove unless the product is all or virtually all made in the US, with records to prove it.</td></tr>
+<tr><td><span class='sev med'>Medium</span></td><td><b>Ad tracking pixels on product pages</b><span class='why'>Pixels on peptide pages can send what amounts to consumer health data to ad platforms (Washington&#x27;s My Health My Data Act has a private right of action), and ad platforms ban unapproved-substance promotion.</span></td><td>Remove ad pixels from product pages, or get privacy counsel&#x27;s sign-off and consent.</td></tr>
+<tr><td><span class='sev low'>Low</span></td><td><b>No research-use statement found <span class='req'>required check</span></b><span class='why'>Every letter rejects the disclaimer, but having none is worse.</span></td><td>Clear research-use statement on product pages, checkout, labels, invoices.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>No lab report (COA) referenced on the site <span class='req'>required check</span></b><span class='why'>Mismatched or missing lab reports sit behind the Paradigm Peptides prosecution.</span></td><td>Per-lot third-party COA on every product page; run the lab report check.</td></tr>
+<tr><td><span class='sev high'>High</span></td><td><b>No research-buyer qualification found <span class='req'>required check</span></b><span class='why'>The research-use exemption (21 CFR 201.125) applies only to shipments to people lawfully engaged in research; a disclaimer without buyer qualification does not hold up.</span></td><td>Collect organization and research purpose at checkout with a per-order attestation, and review unusual orders.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="sources" style="padding-top:24px">
+  <div class="in">
+    <div class="sec-head"><span class="kicker">Where we watch</span><h2>The enforcement watch's source list</h2><p>Every source is checked on its cadence and filtered for peptide, GLP-1, SARMs and research-use terms. New items are tagged to an area above before any rule changes.</p></div>
+    <div class="tw"><table class="src-table">
+      <thead><tr><th>Source</th><th>Link</th><th>How</th><th style="width:110px">Cadence</th></tr></thead>
+      <tbody>
+<tr><td><b>FDA warning letters</b></td><td><a href='https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters'>fda.gov</a></td><td>Page-diff (no official RSS found)</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>FDA press releases</b></td><td><a href='https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml'>fda.gov</a></td><td>RSS</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>FDA criminal investigations (OCI)</b></td><td><a href='https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/oci-press-releases/rss.xml'>fda.gov</a></td><td>RSS</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>FDA Health Fraud / What&#x27;s New: Drugs / MedWatch</b></td><td><a href='https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds'>fda.gov</a></td><td>RSS</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>Federal Register (peptide, compounding, bulks)</b></td><td><a href='https://www.federalregister.gov/api/v1/documents.rss?conditions[term]=peptide'>federalregister.gov</a></td><td>RSS / API, no key</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>Regulations.gov dockets HHS-OASH-2026-0496 and FDA-2025-N-6895</b></td><td><a href='https://www.regulations.gov'>regulations.gov</a></td><td>API (api.data.gov key) or email</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>DOJ press releases</b></td><td><a href='https://www.justice.gov/developer/api-documentation/api_v1'>justice.gov</a></td><td>API</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>U.S. Attorneys&#x27; press releases</b></td><td><a href='https://www.justice.gov/usao/subscribe'>justice.gov</a></td><td>RSS / email</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>FTC press releases</b></td><td><a href='https://www.ftc.gov/feeds/press-release.xml'>ftc.gov</a></td><td>RSS</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>CourtListener (Lilly, Novo, &quot;retatrutide&quot;, &quot;research use only&quot;)</b></td><td><a href='https://wiki.free.law/c/courtlistener/help/alerts/'>wiki.free.law</a></td><td>Alerts, webhooks, API</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>Google Alerts (same keywords)</b></td><td><a href='https://www.google.com/alerts'>google.com</a></td><td>RSS delivery</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>Law-firm blogs: Hyman Phelps FDA Law Blog, Kelley Drye Ad Law Access, Venable, Goodwin, McDermott, Polsinelli</b></td><td>each firm&#x27;s site</td><td>RSS or email</td><td><span class='cad'>Daily</span></td></tr>
+<tr><td><b>FDA unapproved GLP-1 consumer page</b></td><td><a href='https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss'>fda.gov</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>FDA import alerts 66-80 (GLP-1 APIs) and 66-41 (unapproved drugs)</b></td><td><a href='https://www.accessdata.fda.gov/cms_IA/importalert_1186.html'>accessdata.fda.gov</a> <a href='https://www.accessdata.fda.gov/cms_ia/importalert_190.html'>accessdata.fda.gov</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>FDA bulks Category 2 list</b></td><td><a href='https://www.fda.gov/Drugs/GuidanceComplianceRegulatoryInformation/PharmacyCompounding/ucm502449.htm'>fda.gov</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>FDA Data Dashboard, compliance actions</b></td><td><a href='https://datadashboard.fda.gov/oii/cd/complianceactions.htm'>datadashboard.fda.gov</a></td><td>API (key requirement unverified)</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>eCFR parts 201, 255, 465</b></td><td><a href='https://www.ecfr.gov'>ecfr.gov</a></td><td>API / page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>State boards: Ohio, Kentucky, Alabama, Mississippi, South Carolina pharmacy and medical boards; NABP</b></td><td>see the Regulatory Map</td><td>Page-diff, newsletters</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>State attorneys general (Connecticut and others)</b></td><td><a href='https://portal.ct.gov/ag'>portal.ct.gov</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>Payment rules: Visa public rules, Mastercard Security Rules (MATCH)</b></td><td><a href='https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf'>usa.visa.com</a> <a href='https://www.mastercard.us/content/dam/public/mastercardcom/na/global-site/documents/SPME-Manual.pdf'>mastercard.us</a></td><td>Page-diff</td><td><span class='cad'>Monthly</span></td></tr>
+<tr><td><b>Processor policies: Stripe, Shopify Payments, Square, PayPal</b></td><td><a href='https://stripe.com/legal/restricted-businesses'>stripe.com</a> <a href='https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility'>help.shopify.com</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>Ad policies: Google Ads, Meta, TikTok</b></td><td><a href='https://support.google.com/adspolicy/answer/176031'>support.google.com</a> <a href='https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/'>transparency.meta.com</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>LegitScript press and peptide reports</b></td><td><a href='https://www.legitscript.com/about/press/'>legitscript.com</a></td><td>Page-diff</td><td><span class='cad'>Weekly</span></td></tr>
+<tr><td><b>USPS Publication 52 (mailing drugs)</b></td><td><a href='https://pe.usps.com/text/pub52/pub52c4_020.htm'>pe.usps.com</a></td><td>Page-diff</td><td><span class='cad'>Every 2 weeks</span></td></tr>
+<tr><td><b>Partnership for Safe Medicines, RAPS Regulatory Focus, National Consumers League</b></td><td>safemedicines.org · raps.org · nclnet.org</td><td>RSS / email</td><td><span class='cad'>Weekly</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <div class="row">
+      <a class="logo" href="#top"><svg aria-hidden="true"><use href="#cb-mark"/></svg><span>Pep<b>Scrub</b></span></a>
+      <span><a href="/">Packages ↗</a> · <a href="/brief/">Compliance brief and sources ↗</a></span>
+    </div>
+    <p>This map summarizes public rules, enforcement actions and policies as of December 3, 2026. It is general information, not legal advice, and it doesn't say whether any business is or isn't compliant. Laws and policies change; talk to a qualified FDA attorney before acting on any of it.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn = document.getElementById('toggle-all');
+  var areas = Array.prototype.slice.call(document.querySelectorAll('.area'));
+  function sync(){ btn.textContent = areas.every(function(a){ return a.open; }) ? 'Collapse all' : 'Expand all'; }
+  btn.addEventListener('click', function(){
+    var open = !areas.every(function(a){ return a.open; });
+    areas.forEach(function(a){ a.open = open; });
+    sync();
+  });
+  areas.forEach(function(a){ a.addEventListener('toggle', sync); });
+  document.querySelectorAll('a[href^="http"]').forEach(function(a){ if(!a.target){ a.target = '_blank'; a.rel = 'noopener'; } });
+  sync();
+})();
+</script>
+
+
+</body>
+</html>
